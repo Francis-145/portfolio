@@ -32,6 +32,14 @@ import netlifyLogo from './assets/tech_logo/netlify.png';
 import vercelLogo from './assets/tech_logo/vercel.png';
 import postgreLogo from './assets/tech_logo/postgre.png';
 import csharpLogo from './assets/tech_logo/csharp.png';
+import msqllogo from './assets/tech_logo/MSQL.png'
+import pbilogo from './assets/tech_logo/pbi.png'
+import excellogo from './assets/tech_logo/excel.png'
+import pythonlogo from './assets/tech_logo/python.png'
+import snowflakelogo from './assets/tech_logo/snowflake.png'
+import azurelogo from './assets/tech_logo/azure.png'
+import bqlogo from './assets/tech_logo/bi.png'
+import splogo from './assets/tech_logo/staffproof_logo.jpg'
 
 // Experience Section Logo's
 import webverseLogo from './assets/company_logo/webverse_logo.png';
@@ -42,6 +50,8 @@ import newtonschoolLogo from './assets/company_logo/newtonschool_logo.png';
 import glaLogo from './assets/education_logo/gla_logo.png';
 import bsaLogo from './assets/education_logo/bsa_logo.png';
 import vpsLogo from './assets/education_logo/vps_logo.png';
+import rguktlogo from './assets/tech_logo/rgukt.jpg'
+import ssclogo from './assets/tech_logo/ssc.jpg'
 
 // Project Section Logo's
 import githubdetLogo from './assets/work_logo/github_det.png';
@@ -53,61 +63,70 @@ import webverLogo from './assets/work_logo/web_dig.png';
 import cmLogo from './assets/work_logo/cm.png';
 import imagesearchLogo from './assets/work_logo/image_search.png';
 import removebgLogo from './assets/work_logo/remove_bg.png';
+import upilogo from './assets/projects/upi.jpg'
 
 
 export const SkillsInfo = [
   {
-    title: 'Frontend',
+    title: 'Data Analytics',
     skills: [
-      { name: 'HTML', logo: htmlLogo },
-      { name: 'CSS', logo: cssLogo },
-      { name: 'SASS', logo: sassLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'React JS', logo: reactjsLogo },
-      { name: 'Angular', logo: angularLogo },
-      { name: 'Redux', logo: reduxLogo },
-      { name: 'Next JS', logo: nextjsLogo },
-      { name: 'Tailwind CSS', logo: tailwindcssLogo },
-      { name: 'GSAP', logo: gsapLogo },
-      { name: 'Material UI', logo: materialuiLogo },
-      { name: 'Bootstrap', logo: bootstrapLogo },
+      //{ name: 'HTML', logo: htmlLogo },
+     // { name: 'CSS', logo: cssLogo },
+      //{ name: 'SASS', logo: sassLogo },
+      // { name: 'JavaScript', logo: javascriptLogo },
+      // { name: 'React JS', logo: reactjsLogo },
+      // { name: 'Angular', logo: angularLogo },
+      // { name: 'Redux', logo: reduxLogo },
+      // { name: 'Next JS', logo: nextjsLogo },
+      // { name: 'Tailwind CSS', logo: tailwindcssLogo },
+      // { name: 'GSAP', logo: gsapLogo },
+      // { name: 'Material UI', logo: materialuiLogo },
+      // { name: 'Bootstrap', logo: bootstrapLogo },
+      { name: 'MS SQL Server', logo: msqllogo },
+      { name: 'Power BI', logo: pbilogo },
+      { name: 'Advanced Excel', logo: excellogo },
+      { name: 'Python', logo: pythonlogo },
+      { name: 'SnowFlake', logo: snowflakelogo },
+      { name: 'Azure', logo: azurelogo},
+      { name: 'BigQuery', logo: bqlogo },
     ],
   },
-  {
-    title: 'Backend',
-    skills: [
-      { name: 'Springboot', logo: springbootLogo },
-      { name: 'Node JS', logo: nodejsLogo },
-      { name: 'Express JS', logo: expressjsLogo },
-      { name: 'MySQL', logo: mysqlLogo },
-      { name: 'MongoDB', logo: mongodbLogo },
-      { name: 'Firebase', logo: firebaseLogo },
-      { name: 'PostgreSQL', logo: postgreLogo },
-    ],
-  },
-  {
-    title: 'Languages',
-    skills: [
-      { name: 'C', logo: cLogo },
-      { name: 'C++', logo: cppLogo },
-      { name: 'Java', logo: javaLogo },
-      { name: 'Python', logo: pythonLogo },
-      { name: 'C-Sharp', logo: csharpLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'TypeScript', logo: typescriptLogo },
-    ],
-  },
+  // {
+  //   title: 'Data Science',
+  //   skills: [
+  //     { name: 'Springboot', logo: springbootLogo },
+  //     { name: 'Node JS', logo: nodejsLogo },
+  //     { name: 'Express JS', logo: expressjsLogo },
+  //     { name: 'MySQL', logo: mysqlLogo },
+  //     { name: 'MongoDB', logo: mongodbLogo },
+  //     { name: 'Firebase', logo: firebaseLogo },
+  //     { name: 'PostgreSQL', logo: postgreLogo },
+  //   ],
+  // },
+  // {
+  //   title: 'Languages',
+  //   skills: [
+  //     //{ name: 'C', logo: cLogo },
+  //     //{ name: 'C++', logo: cppLogo },
+  //      { name: 'Python', logo: pythonLogo },
+  //     { name: 'Java', logo: javaLogo },
+  //     { name: 'JavaScript', logo: javascriptLogo },
+  //    // { name: 'C-Sharp', logo: csharpLogo },
+     
+  //    // { name: 'TypeScript', logo: typescriptLogo },
+  //   ],
+  // },
   {
     title: 'Tools',
     skills: [
       { name: 'Git', logo: gitLogo },
       { name: 'GitHub', logo: githubLogo },
       { name: 'VS Code', logo: vscodeLogo },
-      { name: 'Postman', logo: postmanLogo },
-      { name: 'Compass', logo: mcLogo },
+     // { name: 'Postman', logo: postmanLogo },
+     // { name: 'Compass', logo: mcLogo },
       { name: 'Vercel', logo: vercelLogo },
       { name: 'Netlify', logo: netlifyLogo },
-      { name: 'Figma', logo: figmaLogo },
+     // { name: 'Figma', logo: figmaLogo },
     ],
   },
 ];
@@ -115,187 +134,251 @@ export const SkillsInfo = [
   export const experiences = [
     {
       id: 0,
-      img: webverseLogo,
-      role: "Fullstack Developer",
-      company: "Webverse Digital",
-      date: "April 2024 - Present",
-      desc: "Developed dynamic and scalable web applications using the MERN stack, handling both frontend and backend development. Collaborated with cross-functional teams to build responsive UI, implement RESTful APIs, and optimize application performance in an agile environment.",
+      img: splogo,
+      role: "Profile Analyst",
+      company: "StaffProof Technologies pvt ltd",
+      date: "June 2025 - Sept 2025",
+      desc: "As a Profile Analyst at Staffproof Technologies, I was responsible for validating and maintaining candidate and client profiles to ensure data accuracy, preparing daily reports and dashboards for performance tracking, and collaborating with business teams and web developers during website creation to align data requirements with functional needs.",
       skills: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React JS",
-        "TypeScript",
-        "Node JS",
-        "Tailwind CSS",
-        "MongoDb",
-        "Redux",
-        " Next Js",
-      ],
-    },
-    {
-      id: 1,
-      img: agcLogo,
-      role: "Fullstack Engineer",
-      company: "Agumentik Group of Companies",
-      date: "July 2023 - March 2024",
-      desc: "Contributed to innovative projects as a Fullstack Engineer, leading both frontend and backend development using technologies such as HTML, CSS, JavaScript, PHP, SQL, Bootstrap, and ReactJS. Worked closely with the team to deliver responsive, high-performance web applications and improve user experience through seamless integration of various technologies.",
-      skills: [
-        "ReactJS",
-        "Redux",
-        "JavaScript",
-        "Tailwind CSS",
-        "HTML",
-        "CSS",
         "SQL",
+        "Google Sheets",
+        "Advanced Excel",
+        "Reporting",
+        "Dashboards",
+      
       ],
     },
-    {
-      id: 2,
-      img: newtonschoolLogo,
-      role: "Frontend Intern",
-      company: "Newton School",
-      date: "September 2021 - August 2022",
-      desc: "Worked as a Frontend Developer Intern, designing and implementing scalable UI components and responsive websites using HTML, CSS, JavaScript, Bootstrap, and Material UI. Collaborated with the design team to translate wireframes and prototypes from Figma into interactive, user-friendly web pages.",
-      skills: [
-        "HTML",
-        "CSS",
-        "Javascript",
-        "Bootstrap",
-        "Figma",
-        "Material UI",
-      ],
-    },
+    // {
+    //   id: 1,
+    //   img: agcLogo,
+    //   role: "Fullstack Engineer",
+    //   company: "Agumentik Group of Companies",
+    //   date: "July 2023 - March 2024",
+    //   desc: "Contributed to innovative projects as a Fullstack Engineer, leading both frontend and backend development using technologies such as HTML, CSS, JavaScript, PHP, SQL, Bootstrap, and ReactJS. Worked closely with the team to deliver responsive, high-performance web applications and improve user experience through seamless integration of various technologies.",
+    //   skills: [
+    //     "ReactJS",
+    //     "Redux",
+    //     "JavaScript",
+    //     "Tailwind CSS",
+    //     "HTML",
+    //     "CSS",
+    //     "SQL",
+    //   ],
+    // },
+    // {
+    //   id: 2,
+    //   img: newtonschoolLogo,
+    //   role: "Frontend Intern",
+    //   company: "Newton School",
+    //   date: "September 2021 - August 2022",
+    //   desc: "Worked as a Frontend Developer Intern, designing and implementing scalable UI components and responsive websites using HTML, CSS, JavaScript, Bootstrap, and Material UI. Collaborated with the design team to translate wireframes and prototypes from Figma into interactive, user-friendly web pages.",
+    //   skills: [
+    //     "HTML",
+    //     "CSS",
+    //     "Javascript",
+    //     "Bootstrap",
+    //     "Figma",
+    //     "Material UI",
+    //   ],
+    // },
   ];
   
   export const education = [
-    {
-      id: 0,
-      img: glaLogo,
-      school: "GLA University, Mathura",
-      date: "Sept 2022 - July 2024",
-      grade: "7.81 CGPA",
-      desc: "I have completed my Master's degree (MCA) in Computer Applications from GLA University, Mathura. During my time at GLA, I gained a strong foundation in programming, software development, and computer science principles. I have studied courses such as Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Web Development, and Software Engineering. I actively participated in various workshops and technical events, which enhanced my skills and knowledge. My experience at GLA University has been instrumental in shaping my technical abilities and professional growth.",
-      degree: "Master of Computer Applications - MCA",
-    },
+    // {
+    //   id: 0,
+    //   img: rguktlogo,
+    //   school: "GLA University, Mathura",
+    //   date: "Sept 2022 - July 2024",
+    //   grade: "7.81 CGPA",
+    //   desc: "I have completed my Master's degree (MCA) in Computer Applications from GLA University, Mathura. During my time at GLA, I gained a strong foundation in programming, software development, and computer science principles. I have studied courses such as Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Web Development, and Software Engineering. I actively participated in various workshops and technical events, which enhanced my skills and knowledge. My experience at GLA University has been instrumental in shaping my technical abilities and professional growth.",
+    //   degree: "Master of Computer Applications - MCA",
+    // },
     {
       id: 1,
-      img: bsaLogo,
-      school: "BSA College, Mathura",
-      date: "Sept 2018 - Aug 2021",
-      grade: "73.2%",
-      desc: "I completed my Bachelor's degree in Computer Science (B.Sc.) from BSA College, Mathura. Throughout my studies, I was immersed in a variety of subjects that deepened my understanding of computing and technology. From exploring Data Structures and Algorithms to diving into Web Development and Database Management Systems, I gained practical insights into the world of software development. My time at BSA College allowed me to work on projects that applied theoretical concepts to real-world problems.",
-      degree: "Bachelor of Science - BSC (Computer Science)",
+      img: rguktlogo,
+      school: "Rajiv Gandhi University of Knowledge Technologies , Basar",
+      date: "June 2021 - May 2025",
+      grade: "82.0%",
+      desc: "I completed my B.Tech in Electronics and Communication Engineering from RGUKT Basar, where I gained a strong foundation in technology. Over time, I discovered my true interest in IT and Data Analytics, exploring programming, databases, and visualization tools. My journey has been about applying both engineering and analytical thinking to turn raw data into insights and solve real-world problems.",
+      degree: "Bachelor of Technology - B.Tech (Electronics & Communication)",
     },
     {
       id: 2,
-      img: vpsLogo,
-      school: "Vatsalya Public School Govardhan, Mathura",
-      date: "Apr 2017 - March 2018",
-      grade: "78%",
-      desc: "I completed my class 12 education from Vatsalya Public School, Govardhan, under the CBSE board, where I studied Physics, Chemistry, and Mathematics (PCM) with Computer Science.",
-      degree: "CBSE(XII) - PCM with Computer Science",
+      img: rguktlogo,
+      school: "Rajiv Gandhi University of Knowledge Technologies , Basar",
+      date: "June 2019 - May 2021",
+      grade: "88.8%",
+      desc: "I completed my Pre-University Course (PUC) at RGUKT Basar with Mathematics, Physics, and Chemistry (MPC) as my core subjects, which built a strong foundation in problem-solving and analytical thinking..",
+      degree: "Pre University Course (MPC)",
     },
     {
       id: 3,
-      img: vpsLogo,
-      school: "Vatsalya Public School Govardhan, Mathura",
-      date: "Apr 2015 - March 2016",
-      grade: "87.5%",
-      desc: "I completed my class 10 education from Vatsalya Public School, Govardhan, under the CBSE board, where I studied Science with Computer.",
-      degree: "CBSE(X), Science with Computer Application",
+      img: ssclogo,
+      school: "Zilla Parishad High School , P.A.Pally",
+      date: "June 2018 - April 2019",
+      grade: "98.0%",
+      desc: "I completed my class 10 education from Zilla Parishad High School , P.A.Pally , under the Telangana State board.",
+      degree: "Secondary School Certification (SSC)",
     },
   ];
   
+import superstorelogo from './assets/projects/superstore.jpg'
+import elearnlogo from './assets/projects/elearn.jpg'
+import insurancelogo from './assets/projects/insurance.jpg'
+import hospitallogo from './assets/projects/hospital.jpg'
+import saleslogo from './assets/projects/sales.jpg'
+import ecomlogo from './assets/projects/ecom.jpg'
+import credlogo from './assets/projects/cred.jpg'
+import olympicslogo from './assets/projects/olympics.jpg'
+import loanlogo from './assets/projects/loan1.jpg'
+import houselogo from './assets/projects/house.jpg'
+import prodlogo from './assets/projects/prod.jpg'
+
   export const projects = [
-    {
-      id: 0,
-      title: "GitHub Profile Detective",
-      description:
-        "A powerful and user-friendly React.js application designed to uncover and showcase detailed GitHub profile information. Simply enter a GitHub username, and the app fetches comprehensive data, including profile stats, repositories, followers, and contributions. The intuitive interface ensures a seamless experience, making it a must-visit tool for developers and recruiters.",
-      image: githubdetLogo,
-      tags: ["HTML", "CSS", "JavaScript", "React JS", "API"],
-      github: "https://github.com/codingmastr/GitHub-Profile-Search-App-Using-React-JS",
-      webapp: "https://githubprofiledetective.netlify.app/",
-    },
-    {
-      id: 1,
-      title: "CS Prep",
-      description:
-        "A full-stack quiz-based platform designed for GATE/UGC NET students to practice previous year questions and create customized tests. The platform offers comprehensive profile stats and detailed results, helping students track and improve their preparation journey effectively.",
-      image: csprepLogo,
-      tags: ["React JS", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/CSPrep",
-      webapp: "https://csprep.netlify.app/",
-    },
-    {
-      id: 2,
-      title: "Movie Recommendation App",
-      description:
-        "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
-      image: movierecLogo,
-      tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/Movie-Recommendation-App",
-      webapp: "https://movie-recommendation-app-jet.vercel.app/",
-    },
-    {
-      id: 3,
-      title: "Email Validator NPM Package",
-      description:
-        "An efficient and customizable NPM package for validating email addresses. Built using React.js and Node.js, it provides robust validation features to help developers ensure that email inputs meet required formats and standards.",
-      image: npmLogo,
-      tags: ["React JS", "Node.js", "NPM", "Validation"],
-      github: "https://github.com/codingmastr/cmtk-email-validator",
-      webapp: "https://www.npmjs.com/package/cmtk-email-validator",
-    },
-    {
-      id: 4,
-      title: "Task Reminder Chrome Extension Tool",
-      description:
-        "A productivity-boosting Chrome extension designed to help users manage and remember their daily tasks. Built using JavaScript, it offers a simple interface with reminders and task notifications to keep users on track.",
-      image: taskremLogo,
-      tags: ["JavaScript", "Chrome Extension", "HTML", "CSS"],
-      github: "https://github.com/codingmastr/Task-Reminder-Tool",
-      webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
-    },
-    {
-      id: 5,
-      title: "Webverse Digital",
-      description:
-        "The official website for Webverse Digital, a creative digital marketing agency. Built using HTML, CSS, and JavaScript, it features visually appealing animations and a clean design to showcase the agency's services.",
-      image: webverLogo,
-      tags: ["HTML", "CSS", "JavaScript", "Framer Motion"],
-      github: "https://github.com/codingmastr/Webverse-Digital",
-      webapp: "https://webversedigital.com/",
-    },
-    {
-      id: 6,
-      title: "Coding Master",
-      description:
-        "An ed-tech platform where users can access tech and coding-related blogs, notes, interview questions, e-books, and premium content with payment integration. Built with full-stack technologies for a seamless learning experience.",
-      image: cmLogo,
-      tags: ["React JS", "Node.js", "MongoDB", "Express", "Payment Integration"],
-      github: "https://codingmasterweb.in/",
-      webapp: "https://codingmasterweb.in/",
-    },
-    {
-      id: 7,
-      title: "Image Search App",
-      description:
-        "A React.js-based image search application that allows users to search and download high-quality images from the web. Built using external APIs to ensure a vast library of results for various queries.",
-      image: imagesearchLogo,
-      tags: ["React JS", "API", "Search Feature", "CSS", "Javascript"],
-      github: "https://github.com/codingmastr/Image-Search-App",
-      webapp: "https://imagsearch.netlify.app/",
-    },
-    {
-      id: 8,
-      title: "Image Background Remover",
-      description:
-        "An efficient background removal app built with React.js and API integration. Users can upload any image, remove the background, and download the transparent version for further use.",
-      image: removebgLogo,
-      tags: ["React JS", "API", "Image Processing", "HTML", "CSS", "Javascript"],
-      github: "https://github.com/codingmastr/Image-Background-Remover",
-      webapp: "https://removeyourbg.netlify.app/",
-    },
-  ];  
+    
+  {
+    id: 0,
+    title: "Superstore Sales Dashboard",
+    domain: "Power BI",
+    description:
+      "Interactive Power BI dashboard analyzing sales, profit & customer behavior for the Superstore dataset.",
+    image:
+      superstorelogo,
+    tags: ["Power BI", "Sales", "Dashboard", "KPI"],
+    github: "", // put your repo link
+    webapp: "", // if deployed
+  },
+  {
+    id: 1,
+    title: "E-Learning Analytics",
+    domain: "Power BI",
+    description:
+      "Dashboard analyzing student engagement, course completion, and performance metrics in an e-learning platform.",
+    image:
+      elearnlogo,
+    tags: ["Power BI", "Analytics", "Education", "Engagement"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 2,
+    title: "Hospital Dashboard",
+    domain: "Excel",
+    description:
+      "Hospital operations dashboard in Excel showing bed occupancy, patient flow, and resource utilization.",
+    image:
+      hospitallogo,
+    tags: ["Excel", "Healthcare", "Dashboard"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 3,
+    title: "Credit Card Trends in India",
+    domain: "SQL",
+    description:
+      "SQL analysis of Indian credit card usage trends — spending patterns, comparisons over time, segmentation.",
+    image:
+     credlogo,
+    tags: ["SQL", "Data Analysis", "Finance"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 4,
+    title: "Olympics Trends",
+    domain: "SQL",
+    description:
+      "Exploratory analysis of Olympics data (medals, participation, country comparisons) using SQL queries.",
+    image:
+     olympicslogo,
+    tags: ["SQL", "Sports Analytics", "Trends"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 5,
+    title: "Loans Analysis",
+    domain: "End-to-End",
+    description:
+      "End-to-end project for loan data: from ingestion, cleaning, modeling to dashboard & insights.",
+    image:
+     loanlogo,
+    tags: ["Python", "SQL", "Dashboard", "ETL"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 6,
+    title: "E-commerce Sales",
+    domain: "End-to-End",
+    description:
+      "Complete pipeline project for e-commerce: sales data pipeline, analytics, and user dashboards.",
+    image:
+      ecomlogo,
+    tags: ["Python", "SQL", "Dashboard", "ML"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 7,
+    title: "Housing Data Analysis",
+    domain: "End-to-End",
+    description:
+      "Analysis of housing market data: feature engineering, predictive modeling, and visual dashboards.",
+    image:
+      houselogo,
+    tags: ["Python", "ML", "Dashboard", "Data Cleaning"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 8,
+    title: "Insurance Data Analysis",
+    domain: "Power BI",
+    description:
+      "Insurance claim data dashboard in Power BI analyzing claim frequency, costs, and risk segments.",
+    image:
+      insurancelogo,
+    tags: ["Power BI", "Insurance", "Risk Analytics"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 9,
+    title: "UPI Transaction Analysis",
+    domain: "Power BI",
+    description:
+      "Visualization of UPI transaction trends, volumes, peak times and regional breakdown in India.",
+    image:
+      upilogo,
+    tags: ["Power BI", "Fintech", "Transactions"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 10,
+    title: "Sales Dashboard",
+    domain: "Excel",
+    description:
+      "Excel dashboard for sales performance: monthly trends, top products, region-wise summaries.",
+    image:
+      saleslogo,
+    tags: ["Excel", "Sales", "Dashboard"],
+    github: "",
+    webapp: "",
+  },
+  {
+    id: 11,
+    title: "Production Data Analysis",
+    domain: "Excel",
+    description:
+      "Analysis of production line data: downtime, throughput, quality metrics in Excel dashboards.",
+    image:
+      prodlogo,
+    tags: ["Excel", "Operations", "Dashboard"],
+    github: "",
+    webapp: "",
+  },
+];
+  

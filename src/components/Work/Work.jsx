@@ -1,5 +1,8 @@
 import React, { useState } from "react";
 import { projects } from "../../constants";
+import Slider from "react-slick"; // npm install react-slick slick-carousel
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 
 const Work = () => {
   const [selectedProject, setSelectedProject] = useState(null);
@@ -10,6 +13,22 @@ const Work = () => {
 
   const handleCloseModal = () => {
     setSelectedProject(null);
+  };
+
+  // Fixed list of domains
+  const domains = ["Power BI", "Excel", "SQL", "Python", "End-to-End"];
+
+  // Carousel settings
+  const settings = {
+    dots: true,
+    infinite: true,
+    speed: 500,
+    slidesToShow: 3,
+    slidesToScroll: 1,
+    responsive: [
+      { breakpoint: 1024, settings: { slidesToShow: 2 } },
+      { breakpoint: 640, settings: { slidesToShow: 1 } },
+    ],
   };
 
   return (
@@ -27,42 +46,59 @@ const Work = () => {
         </p>
       </div>
 
-      {/* Projects Grid */}
-      <div className="grid gap-12 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-        {projects.map((project) => (
-          <div
-            key={project.id}
-            onClick={() => handleOpenModal(project)}
-            className="border border-white bg-gray-900 backdrop-blur-md rounded-2xl shadow-2xl overflow-hidden cursor-pointer hover:shadow-purple-500/50 hover:-translate-y-2 transition-transform duration-300"
-          >
-            <div className="p-4">
-              <img
-                src={project.image}
-                alt={project.title}
-                className="w-full h-48 object-cover rounded-xl"
-              />
-            </div>
-            <div className="p-6">
-              <h3 className="text-2xl font-bold text-white mb-2">
-                {project.title}
-              </h3>
-              <p className="text-gray-500 mb-4 pt-4 line-clamp-3">
-                {project.description}
-              </p>
-              <div className="mb-4">
-                {project.tags.map((tag, index) => (
-                  <span
-                    key={index}
-                    className="inline-block bg-[#251f38] text-xs font-semibold text-purple-500 rounded-full px-2 py-1 mr-2 mb-2"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </div>
+      {/* Render projects by domain */}
+      {domains.map((domain) => {
+        const domainProjects = projects.filter((p) => p.domain === domain);
+        if (domainProjects.length === 0) return null;
+
+        return (
+          <div key={domain} className="mb-16">
+            {/* Domain heading */}
+            <h3 className="text-3xl font-bold text-white mb-8 text-center">
+              {domain}
+            </h3>
+
+            {/* Carousel */}
+            <Slider {...settings}>
+              {domainProjects.map((project) => (
+                <div
+                  key={project.id}
+                  onClick={() => handleOpenModal(project)}
+                  className="px-3 h-[450px] flex flex-col"
+                >
+                  <div className="border border-white bg-gray-900 backdrop-blur-md rounded-2xl shadow-2xl overflow-hidden cursor-pointer hover:shadow-purple-500/50 hover:-translate-y-2 transition-transform duration-300">
+                    <div className="p-4">
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-48 object-cover rounded-xl"
+                      />
+                    </div>
+                    <div className="p-6">
+                      <h3 className="text-2xl font-bold text-white mb-2">
+                        {project.title}
+                      </h3>
+                      <p className="text-gray-500 mb-4 pt-4 line-clamp-3">
+                        {project.description}
+                      </p>
+                      <div className="mb-4">
+                        {project.tags.map((tag, index) => (
+                          <span
+                            key={index}
+                            className="inline-block bg-[#251f38] text-xs font-semibold text-purple-500 rounded-full px-2 py-1 mr-2 mb-2"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </Slider>
           </div>
-        ))}
-      </div>
+        );
+      })}
 
       {/* Modal Container */}
       {selectedProject && (
